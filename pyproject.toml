@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cwm"
+version = "1.0.0"
+description = "Extract and classify messages in text using regular expressions"
+readme = "README.md"
+requires-python = ">=3.10"
